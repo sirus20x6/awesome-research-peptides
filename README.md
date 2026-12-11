@@ -1,5 +1,7 @@
 # Awesome Research Peptide Vendors [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+[![PeptideCompare: peptides, compared on the evidence](img/peptidecompare.jpg)](https://peptidecompare.net/?ref=github)
+
 > A curated list of research-peptide vendors with independent lab-test evidence: where each one ships, what it stocks, and its discount code where there is one. Maintained by [PeptideCompare](https://peptidecompare.net/?ref=github), which compares prices and lab tests across hundreds of vendors.
 
 Updated December 11, 2026. Vendors are listed by PeptideCompare's [metascore](https://peptidecompare.net/methodology/?ref=github#score) (independent tests of vials bought like a customer would, how a vendor's own lab reports hold up, and buyer reports), highest first. Only vendors with independent lab tests and a score of 65 or more are included.
@@ -63,6 +65,8 @@ Updated December 11, 2026. Vendors are listed by PeptideCompare's [metascore](ht
 
 ### Ion Peptide
 
+<a href="https://peptidecompare.net/v/ion-peptide/?ref=github"><img src="img/v/ion-peptide.jpg" width="600" alt="Ion Peptide: metascore 86, lab tests and paperwork scores"></a>
+
 Metascore **86** · 5 independent lab tests on record.
 
 - **Shop:** [ionpeptide.com](https://ionpeptide.com/?apply-promo=PEPTIDECOMPARE&ref=PEPTIDECOMPARE)
@@ -79,6 +83,8 @@ Metascore **86** · 5 independent lab tests on record.
 
 ### NextGen Health
 
+<a href="https://peptidecompare.net/v/nextgen-health/?ref=github"><img src="img/v/nextgen-health.jpg" width="600" alt="NextGen Health: metascore 86, lab tests and paperwork scores"></a>
+
 Metascore **86** · 6 independent lab tests on record · based in US.
 
 - **Shop:** [ngpeptide.com](https://ngpeptide.com/?ref=peptidecompare)
@@ -93,6 +99,8 @@ Metascore **86** · 6 independent lab tests on record · based in US.
   </details>
 
 ### SaiyanMed
+
+<a href="https://peptidecompare.net/v/saiyanmed/?ref=github"><img src="img/v/saiyanmed.jpg" width="600" alt="SaiyanMed: metascore 86, lab tests and paperwork scores"></a>
 
 Metascore **86** · 43 independent lab tests on record · based in China.
 
@@ -109,6 +117,8 @@ Metascore **86** · 43 independent lab tests on record · based in China.
 
 ### Coffee and Peppers
 
+<a href="https://peptidecompare.net/v/coffee-and-peppers/?ref=github"><img src="img/v/coffee-and-peppers.jpg" width="600" alt="Coffee and Peppers: metascore 85, lab tests and paperwork scores"></a>
+
 Metascore **85** · 30 independent lab tests on record.
 
 - **Shop:** [coffeeandpeppers.com](https://coffeeandpeppers.com/?coupon=peptidecompare)
@@ -124,6 +134,8 @@ Metascore **85** · 30 independent lab tests on record.
 
 ### Certified Peptides
 
+<a href="https://peptidecompare.net/v/certified-peptides/?ref=github"><img src="img/v/certified-peptides.jpg" width="600" alt="Certified Peptides: metascore 85, lab tests and paperwork scores"></a>
+
 Metascore **85** · 67 independent lab tests on record · based in US, WA 98579.
 
 - **Shop:** [certified-pep.com](https://certified-pep.com/?oid=1&affid=21100822)
@@ -138,6 +150,8 @@ Metascore **85** · 67 independent lab tests on record · based in US, WA 98579.
   </details>
 
 ### Alpha Peptides
+
+<a href="https://peptidecompare.net/v/alpha-peptides/?ref=github"><img src="img/v/alpha-peptides.jpg" width="600" alt="Alpha Peptides: metascore 84, lab tests and paperwork scores"></a>
 
 Metascore **84** · 1 independent lab test on record · based in US.
 
@@ -155,6 +169,8 @@ Metascore **84** · 1 independent lab test on record · based in US.
 
 ### Amplified Amino
 
+<a href="https://peptidecompare.net/v/amplified-amino/?ref=github"><img src="img/v/amplified-amino.jpg" width="600" alt="Amplified Amino: metascore 83, lab tests and paperwork scores"></a>
+
 Metascore **83** · 12 independent lab tests on record · based in US: TX 78248.
 
 - **Shop:** [ameanopeptides.com](https://ameanopeptides.com/?ref=nxakmxex)
@@ -169,6 +185,8 @@ Metascore **83** · 12 independent lab tests on record · based in US: TX 78248.
   </details>
 
 ### Royal Peptides
+
+<a href="https://peptidecompare.net/v/royal-peptides/?ref=github"><img src="img/v/royal-peptides.jpg" width="600" alt="Royal Peptides: metascore 82, lab tests and paperwork scores"></a>
 
 Metascore **82** · 34 independent lab tests on record · based in US.
 
@@ -185,6 +203,8 @@ Metascore **82** · 34 independent lab tests on record · based in US.
 
 ### RetaOne Labs
 
+<a href="https://peptidecompare.net/v/retaone-labs/?ref=github"><img src="img/v/retaone-labs.jpg" width="600" alt="RetaOne Labs: metascore 82, lab tests and paperwork scores"></a>
+
 Metascore **82** · 4 independent lab tests on record.
 
 - **Shop:** [retaonelabs.com](https://retaonelabs.com/ref/7niy1/)
@@ -199,6 +219,8 @@ Metascore **82** · 4 independent lab tests on record.
   </details>
 
 ### Onyx Research
+
+<a href="https://peptidecompare.net/v/onyx-research/?ref=github"><img src="img/v/onyx-research.jpg" width="600" alt="Onyx Research: metascore 80, lab tests and paperwork scores"></a>
 
 Metascore **80** · 2 independent lab tests on record · based in US.
 
@@ -215,6 +237,8 @@ Metascore **80** · 2 independent lab tests on record · based in US.
 
 ### Valor peptides
 
+<a href="https://peptidecompare.net/v/valor-peptides/?ref=github"><img src="img/v/valor-peptides.jpg" width="600" alt="Valor peptides: metascore 80, lab tests and paperwork scores"></a>
+
 Metascore **80** · 3 independent lab tests on record.
 
 - **Shop:** [valorpeptides.com](https://valorpeptides.com/?ref=pgkncdqy)
@@ -229,6 +253,8 @@ Metascore **80** · 3 independent lab tests on record.
   </details>
 
 ### Pharma Grade Peptides
+
+<a href="https://peptidecompare.net/v/pharma-grade-peptides/?ref=github"><img src="img/v/pharma-grade-peptides.jpg" width="600" alt="Pharma Grade Peptides: metascore 80, lab tests and paperwork scores"></a>
 
 Metascore **80** · 18 independent lab tests on record.
 
@@ -245,6 +271,8 @@ Metascore **80** · 18 independent lab tests on record.
 
 ### Regenerative Research
 
+<a href="https://peptidecompare.net/v/regenerative-research/?ref=github"><img src="img/v/regenerative-research.jpg" width="600" alt="Regenerative Research: metascore 80, lab tests and paperwork scores"></a>
+
 Metascore **80** · 2 independent lab tests on record.
 
 - **Shop:** [regenerativeresearch.co](https://regenerativeresearch.co/?ref=peptidecompare)
@@ -260,6 +288,8 @@ Metascore **80** · 2 independent lab tests on record.
 
 ### Elite Research Labs
 
+<a href="https://peptidecompare.net/v/elite-research-usa/?ref=github"><img src="img/v/elite-research-usa.jpg" width="600" alt="Elite Research Labs: metascore 80, lab tests and paperwork scores"></a>
+
 Metascore **80** · 51 independent lab tests on record · based in us: Tx.
 
 - **Shop:** [eliteresearchlab.com](https://www.eliteresearchlab.com/?ref=peptidecompare)
@@ -274,6 +304,8 @@ Metascore **80** · 51 independent lab tests on record · based in us: Tx.
   </details>
 
 ### Peptides For Less
+
+<a href="https://peptidecompare.net/v/peptides-for-less/?ref=github"><img src="img/v/peptides-for-less.jpg" width="600" alt="Peptides For Less: metascore 79, lab tests and paperwork scores"></a>
 
 Metascore **79** · 2 independent lab tests on record.
 
@@ -291,6 +323,8 @@ Metascore **79** · 2 independent lab tests on record.
 
 ### Crush Research
 
+<a href="https://peptidecompare.net/v/crush-research/?ref=github"><img src="img/v/crush-research.jpg" width="600" alt="Crush Research: metascore 78, lab tests and paperwork scores"></a>
+
 Metascore **78** · 20 independent lab tests on record · based in US.
 
 - **Shop:** [crushresearch.shop](https://crushresearch.shop/?ref=peptidecompare)
@@ -305,6 +339,8 @@ Metascore **78** · 20 independent lab tests on record · based in US.
   </details>
 
 ### Nexa Labs
+
+<a href="https://peptidecompare.net/v/nexa-labs/?ref=github"><img src="img/v/nexa-labs.jpg" width="600" alt="Nexa Labs: metascore 75, lab tests and paperwork scores"></a>
 
 Metascore **75** · 4 independent lab tests on record · based in china.
 
@@ -321,6 +357,8 @@ Metascore **75** · 4 independent lab tests on record · based in china.
 
 ### Pepturion
 
+<a href="https://peptidecompare.net/v/pepturion/?ref=github"><img src="img/v/pepturion.jpg" width="600" alt="Pepturion: metascore 74, lab tests and paperwork scores"></a>
+
 Metascore **74** · 5 independent lab tests on record.
 
 - **Shop:** [pepturion.com](https://pepturion.com/?coupon=peptidecompare)
@@ -335,6 +373,8 @@ Metascore **74** · 5 independent lab tests on record.
   </details>
 
 ### Atomik Labz
+
+<a href="https://peptidecompare.net/v/atomik-labz/?ref=github"><img src="img/v/atomik-labz.jpg" width="600" alt="Atomik Labz: metascore 74, lab tests and paperwork scores"></a>
 
 Metascore **74** · 45 independent lab tests on record · based in US. Florida, 33411.
 
@@ -351,6 +391,8 @@ Metascore **74** · 45 independent lab tests on record · based in US. Florida, 
 
 ### Modern Aminos
 
+<a href="https://peptidecompare.net/v/modern-aminos/?ref=github"><img src="img/v/modern-aminos.jpg" width="600" alt="Modern Aminos: metascore 73, lab tests and paperwork scores"></a>
+
 Metascore **73** · 6 independent lab tests on record · based in US.
 
 - **Shop:** [modernaminos.com](https://modernaminos.com/?wlr_ref=REF-Q1U-1LX)
@@ -365,6 +407,8 @@ Metascore **73** · 6 independent lab tests on record · based in US.
   </details>
 
 ### Injectify
+
+<a href="https://peptidecompare.net/v/injectify/?ref=github"><img src="img/v/injectify.jpg" width="600" alt="Injectify: metascore 71, lab tests and paperwork scores"></a>
 
 Metascore **71** · 30 independent lab tests on record · based in Canada, Otawa.
 
@@ -381,6 +425,8 @@ Metascore **71** · 30 independent lab tests on record · based in Canada, Otawa
 
 ### Paradigm Peptide
 
+<a href="https://peptidecompare.net/v/paradigm-peptide/?ref=github"><img src="img/v/paradigm-peptide.jpg" width="600" alt="Paradigm Peptide: metascore 70, lab tests and paperwork scores"></a>
+
 Metascore **70** · 17 independent lab tests on record · based in US.
 
 - **Shop:** [paradigm-peptide.com](https://www.paradigm-peptide.com/?ref=peptidecompare)
@@ -395,6 +441,8 @@ Metascore **70** · 17 independent lab tests on record · based in US.
   </details>
 
 ### Licensed Peptides
+
+<a href="https://peptidecompare.net/v/licensed-peptides/?ref=github"><img src="img/v/licensed-peptides.jpg" width="600" alt="Licensed Peptides: metascore 70, lab tests and paperwork scores"></a>
 
 Metascore **70** · 4 independent lab tests on record.
 
@@ -411,6 +459,8 @@ Metascore **70** · 4 independent lab tests on record.
 
 ### Mai Peptide
 
+<a href="https://peptidecompare.net/v/mai-peptide/?ref=github"><img src="img/v/mai-peptide.jpg" width="600" alt="Mai Peptide: metascore 70, lab tests and paperwork scores"></a>
+
 Metascore **70** · 125 independent lab tests on record · based in China.
 
 - **Shop:** [mai-peptides.com](https://mai-peptides.com/?ref=peptidecompare)
@@ -425,6 +475,8 @@ Metascore **70** · 125 independent lab tests on record · based in China.
   </details>
 
 ### Biolongevity Labs
+
+<a href="https://peptidecompare.net/v/biolongevity-labs/?ref=github"><img src="img/v/biolongevity-labs.jpg" width="600" alt="Biolongevity Labs: metascore 69, lab tests and paperwork scores"></a>
 
 Metascore **69** · 34 independent lab tests on record · based in US, Akron, OH 44321.
 
@@ -441,6 +493,8 @@ Metascore **69** · 34 independent lab tests on record · based in US, Akron, OH
 
 ### NXIR Labs
 
+<a href="https://peptidecompare.net/v/nxir-labs/?ref=github"><img src="img/v/nxir-labs.jpg" width="600" alt="NXIR Labs: metascore 68, lab tests and paperwork scores"></a>
+
 Metascore **68** · 2 independent lab tests on record.
 
 - **Shop:** [nxirlabs.com](https://nxirlabs.com/?ref=AFF-8NEEV)
@@ -455,6 +509,8 @@ Metascore **68** · 2 independent lab tests on record.
   </details>
 
 ### Wellness Research Supply
+
+<a href="https://peptidecompare.net/v/wellness-research-supply/?ref=github"><img src="img/v/wellness-research-supply.jpg" width="600" alt="Wellness Research Supply: metascore 68, lab tests and paperwork scores"></a>
 
 Metascore **68** · 1 independent lab test on record · based in Us.
 
@@ -472,6 +528,8 @@ Metascore **68** · 1 independent lab test on record · based in Us.
 
 ### Longevity Plan
 
+<a href="https://peptidecompare.net/v/longevity-plan/?ref=github"><img src="img/v/longevity-plan.jpg" width="600" alt="Longevity Plan: metascore 67, lab tests and paperwork scores"></a>
+
 Metascore **67** · 3 independent lab tests on record.
 
 - **Shop:** [longevityplan.ai](https://longevityplan.ai/?utm_source=PEPTIDECOMPARE)
@@ -486,6 +544,8 @@ Metascore **67** · 3 independent lab tests on record.
   </details>
 
 ### Peptides For Sale
+
+<a href="https://peptidecompare.net/v/peptides-for-sale/?ref=github"><img src="img/v/peptides-for-sale.jpg" width="600" alt="Peptides For Sale: metascore 66, lab tests and paperwork scores"></a>
 
 Metascore **66** · 23 independent lab tests on record · based in US: TN.
 
